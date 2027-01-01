@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM --platform=$BUILDPLATFORM golang:1.27.3-bookworm AS base
+FROM --platform=$BUILDPLATFORM golang:1.27.5-bookworm AS base
 ARG BUILDPLATFORM
 ARG TARGETOS
 ARG TARGETARCH
